@@ -35,7 +35,7 @@ a { color: var(--dunkelblau); text-decoration: underline; text-underline-offset:
 .band { position: relative; background: var(--dunkelblau); height: 50px; }
 .band .wrap { height: 100%; display: flex; align-items: center; justify-content: flex-end; }
 .band img { height: 26px; width: auto; display: block; }
-.bug { position: absolute; left: max(24px, calc((100% - 1240px) / 2 + 24px)); top: calc(var(--bug-h) / -2); width: var(--bug-w); height: var(--bug-h); display: block; }
+.bug { position: absolute; left: 0; top: calc(var(--bug-h) / -2); width: var(--bug-w); height: var(--bug-h); display: block; }
 .bug path { fill: var(--rot); }
 @media (max-width: 991px) { :root { --bug-w: 105px; --bug-h: 30px; } }
 @media (max-width: 575px) { :root { --bug-w: 91px; --bug-h: 26px; } .band img { height: 20px; } .kopf h1 { font-size: 26px; } }
@@ -147,7 +147,7 @@ select.form-control { appearance: auto; }
       <div id="form-errors" class="tool-errors" role="alert" aria-live="polite"></div>
       <button class="btn btn-primary" id="submit" type="submit">Risiko berechnen</button>
       <button class="btn btn-default" id="download" type="button" hidden>Bericht herunterladen</button>
-      <p class="version">Version 1.5 des Offline-Nachbaus. Die klinische Beurteilung bleibt immer erforderlich.</p>
+      <p class="version">Version 1.6 des Offline-Nachbaus. Die klinische Beurteilung bleibt immer erforderlich.</p>
     </form>
   </div>
   <div>
