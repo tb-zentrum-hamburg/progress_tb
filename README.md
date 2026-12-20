@@ -20,6 +20,8 @@ Literatur: Gupta RK et al. Discovery and validation of a personalized risk predi
 
 | Version | Änderung |
 | --- | --- |
+| 1.11 | Knopf „Alle Eingaben löschen“; das Alter ist nicht mehr vorbelegt (Auswahl „– bitte wählen –“), das QuantiFERON-Feld startet leer |
+| 1.10 | Laufende Risikoberechnung: Das Ergebnis wird bei jeder Änderung im Formular sofort aktualisiert, die Schaltfläche „Risiko berechnen“ entfällt |
 | 1.9 | Untertitel und Achsenbeschriftung ohne „latent“ (nur „TB-Infektion“) |
 | 1.8 | Kopfbereich blau mit weißer Überschrift, Hamburg-Logo rechts im Kopf |
 | 1.7 | Layout nutzt die Fensterbreite aus (breiterer Inhaltsbereich, Ergebnisse bleiben bei hohen Fenstern im Blick, zweispaltiger Fußbereich) |
