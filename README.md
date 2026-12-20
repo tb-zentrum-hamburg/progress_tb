@@ -1,0 +1,28 @@
+# ProgressTB
+
+Deutscher Offline-Nachbau des Risikorechners von [periskope.org/tb](https://periskope.org/tb) (PERISKOPE-TB-Modell) im Layout der Marke Hamburg, zur Anwendung im Tuberkulose-Zentrum Hamburg.
+
+Die Datei `index.html` ist eine einzelne, eigenständige Seite und läuft ohne Internetverbindung im Browser. Sie kann direkt geöffnet oder über GitHub Pages bereitgestellt werden.
+
+## Hinweise
+
+- Das Modell gilt nur für Länder mit einer TB-Inzidenz von höchstens 20 pro 100.000 Einwohner und Jahr.
+- Die Originalautoren weisen darauf hin, dass der Rechner auf periskope.org nur für Forschungszwecke gedacht ist, da er nicht UKCA-zertifiziert ist (Stand der Originalseite: Version 2.1 vom 13.04.2026).
+- Die klinische Beurteilung bleibt immer erforderlich.
+
+## Herkunft und Copyright
+
+Original: periskope.org/tb. Die Rechte am Modell, an den Modellparametern und am Originalrechner liegen bei den Urhebern des Originals. Die WHO-Inzidenzdaten stammen aus dem Replikationscode der Modellautoren.
+
+Literatur: Gupta RK et al. Discovery and validation of a personalized risk predictor for incident tuberculosis in low transmission settings. Nat Med. 2020;26(12):1941–1949. doi: [10.1038/s41591-020-1076-0](https://doi.org/10.1038/s41591-020-1076-0). PMID 33077958.
+
+## Änderungen
+
+| Version | Änderung |
+| --- | --- |
+| 1.5 | Schiffsbug vom Kopf in den Fuß verlegt (wie auf den anderen Seiten im Hamburg-Design) |
+| 1.4 | Fragen nach unbestimmtem und nach quantitativem QuantiFERON-Ergebnis gestrichen (im Labor immer quantitativ, nie unbestimmt) |
+| 1.3 | Hinweise zu Gültigkeitsbereich (höchstens 20 pro 100.000) und Forschungsvorbehalt der Originalautoren ergänzt |
+| 1.2 | Vollständige Literaturangabe, Herkunft als Nachbau von periskope.org |
+| 1.1 | Abfrage von Testart und Negativkontrolle gestrichen (immer QuantiFERON, Nullwert immer abgezogen) |
+| 1.0 | Deutsche Fassung im Layout der Marke Hamburg, umbenannt in ProgressTB |
