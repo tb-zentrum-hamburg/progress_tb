@@ -20,6 +20,7 @@ Literatur: Gupta RK et al. Discovery and validation of a personalized risk predi
 
 | Version | Änderung |
 | --- | --- |
+| 1.7 | Layout nutzt die Fensterbreite aus (breiterer Inhaltsbereich, Ergebnisse bleiben bei hohen Fenstern im Blick, zweispaltiger Fußbereich) |
 | 1.6 | Schiffsbug bündig am linken Rand (nicht mehr am Inhaltsrand), nach den Vorgaben der Marke Hamburg |
 | 1.5 | Schiffsbug vom Kopf in den Fuß verlegt (wie auf den anderen Seiten im Hamburg-Design) |
 | 1.4 | Fragen nach unbestimmtem und nach quantitativem QuantiFERON-Ergebnis gestrichen (im Labor immer quantitativ, nie unbestimmt) |
