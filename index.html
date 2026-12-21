@@ -14,7 +14,7 @@
 :root {
   --rot: #e10019; --dunkelblau: #003063; --blau: #005ca9; --grau: #e3e3e3; --fond: #e7e7e7;
   --weiss: #fff; --schwarz: #000; --text-grau: #3c3c3c;
-  --dunkelblau-75: #40648a; --dunkelblau-25: #bfcbd8; --blau-75: #4085bf; --blau-50: #7fadd4; --blau-25: #bfd6e9;
+  --gruen: #2e9b4e; --dunkelblau-75: #40648a; --dunkelblau-25: #bfcbd8; --blau-75: #4085bf; --blau-50: #7fadd4; --blau-25: #bfd6e9;
   --font-hamburg: 'HamburgSans', Arial, sans-serif;
   --font-arial: Arial, 'Helvetica Neue', Helvetica, sans-serif;
   --bug-w: 140px; --bug-h: 40px;
@@ -32,6 +32,7 @@ a { color: var(--dunkelblau); text-decoration: underline; text-underline-offset:
 .kopf .wrap { min-height: 120px; padding-top: 24px; padding-bottom: 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .kopf img { height: 28px; width: auto; display: block; flex: none; }
 .kopf h1 { margin: 0; font-family: var(--font-hamburg); font-weight: 700; font-size: 30px; line-height: 1.2; color: var(--weiss); }
+.kopf .ver { font-family: Arial, sans-serif; font-weight: 400; font-size: 14px; margin-left: 10px; opacity: .85; white-space: nowrap; }
 .kopf p { margin: 6px 0 0; font-family: var(--font-hamburg); font-size: 18px; line-height: 1.4; color: var(--weiss); max-width: 60ch; }
 .bug { position: absolute; left: 0; top: calc(var(--bug-h) / -2); width: var(--bug-w); height: var(--bug-h); display: block; }
 .bug path { fill: var(--rot); }
@@ -41,7 +42,6 @@ a { color: var(--dunkelblau); text-decoration: underline; text-underline-offset:
 /* Aufbau */
 .layout { display: grid; grid-template-columns: minmax(320px, 460px) minmax(0, 1fr); gap: 32px; align-items: start; padding-top: 32px; padding-bottom: 48px; }
 @media (max-width: 767px) { .layout { grid-template-columns: 1fr; } }
-@media (min-width: 768px) and (min-height: 900px) { .tool-results:not(:empty) { position: sticky; top: 16px; } }
 .formspalte { background: var(--weiss); padding: 24px; }
 .formspalte h2 { font-family: var(--font-hamburg); font-weight: 700; font-size: 20px; line-height: 1.3; margin: 0 0 12px; }
 .hinweis { background: var(--blau-25); color: var(--dunkelblau); padding: 12px 14px; font-size: 14px; line-height: 1.5; margin: 0 0 20px; }
@@ -78,7 +78,7 @@ select.form-control { appearance: auto; }
 .legend { display: flex; gap: 16px; font-size: 14px; margin-top: 8px; flex-wrap: wrap; }
 .legend i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; }
 .icon-array { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; max-width: 320px; margin: 10px auto; }
-.icon-array span { aspect-ratio: 1; background: var(--dunkelblau-25); }
+.icon-array span { aspect-ratio: 1; background: var(--gruen); }
 .icon-array span.hit { background: var(--rot); }
 .result-note { font-size: 14px; color: var(--text-grau); margin: 10px 0 0; line-height: 1.5; }
 .result-note.mitte { text-align: center; }
@@ -106,7 +106,7 @@ select.form-control { appearance: auto; }
   <div class="kopf">
     <div class="wrap">
       <div>
-        <h1>ProgressTB</h1>
+        <h1>ProgressTB <span class="ver">Version 1.15</span></h1>
         <p>Risikorechner für die Entwicklung einer Tuberkulose bei TB-Infektion</p>
       </div>
       <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjg5Ljc4IDU0LjAyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iYSIgb3ZlcmZsb3c9ImhpZGRlbiI+PGRlZnM+PC9kZWZzPjxnPjxwYXRoIGQ9Ik0xMTMuNTMgNDYuMDQgMTEzLjc5IDQ1Ljk3IDExMy43OSA0OC42MkM5MS40OSA1NC44MSA3NS4zOCA1My4xMSA1My4xMSA0OC42OCAzMy44OCA0NC44NiAxOS4yNSA0Mi4wNiA3LjEwNTQzZS0xNSA0OC42NUw3LjEwNTQzZS0xNSA0NS45NUMxOS4zIDM5LjUyIDM0LjM2IDQyLjM1IDUzLjYxIDQ2LjE4IDc1LjM3IDUwLjUgOTEuMzUgNTIuMyAxMTMuNTMgNDYuMDVMMTEzLjUzIDQ2LjA1WiIgZmlsbD0iIzU2ODVDNCI+PC9wYXRoPjxwYXRoIGQ9Ik04MS4xNSA0Ni44MSA4MS4wNiAzOC40NEM4MS4wNiAzNS45MiA3OS4wMiAzMy44OCA3Ni41IDMzLjg4IDczLjk4IDMzLjg4IDcxLjk0IDM1LjkyIDcxLjk0IDM4LjQ0TDcxLjg2IDQ2LjA0QzY2Ljk1IDQ1LjQ1IDYyLjE5IDQ0LjY0IDU3LjUgNDMuNzggNTkuNTEgMzguMjIgNjAuNTMgMzMuNzggNjAuOTUgMjcuNDdMOTIuMDUgMjcuNDdDOTIuNDkgMzQuMDUgOTMuOTcgNDAuMjUgOTYuMjEgNDYuNDIgOTAuOTggNDYuOTYgODUuOTcgNDcuMDQgODEuMTQgNDYuODJMODEuMTQgNDYuODJaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTY3LjI5IDguOTQgNjUuNjQgOC45NCA2NC44MSAxMC4zNyA2My45OCA4Ljk0IDYyLjMzIDguOTQgNjMuMTYgNy41MSA2Mi4zMyA2LjA4IDYzLjk4IDYuMDggNjQuODEgNC42NSA2NS42NCA2LjA4IDY3LjI5IDYuMDggNjYuNDYgNy41MSA2Ny4yOSA4Ljk0IDY3LjI5IDguOTRaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTkwLjcgOC45NCA4OS4wNSA4Ljk0IDg4LjIyIDEwLjM3IDg3LjQgOC45NCA4NS43NSA4Ljk0IDg2LjU3IDcuNTEgODUuNzUgNi4wOCA4Ny40IDYuMDggODguMjIgNC42NSA4OS4wNSA2LjA4IDkwLjcgNi4wOCA4OS44OCA3LjUxIDkwLjcgOC45NCA5MC43IDguOTRaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTcyLjI3IDkuNTUgNzIuMjcgOS40QzcyLjI3IDcuNCA3My42NyA1LjcyIDc1LjU0IDUuMjlMNzUuNTQgMy40NiA3NCAzLjQ2IDc0IDEuNzUgNzUuNTQgMS43NSA3NS41NCAwIDc3LjQ5IDAgNzcuNDkgMS43NSA3OS4wMyAxLjc1IDc5LjAzIDMuNDYgNzcuNDkgMy40NiA3Ny40OSA1LjI4Qzc5LjQ4IDUuNzIgODAuNjUgNy41IDgwLjc2IDkuNTVMODIuNDEgOS41NSA4Mi40MSAxMS43MyA4MC41NiAxMS43MyA4MC41NiAyMy40MiA4NC41NSAyMy40MiA4NC41NSAxMS43MyA5MS45MSAxMS43MyA5MS45MSAyMy40MiA5NC4yMyAyMy40MiA5NC4yMyAyNS42NyA1OC44MSAyNS42NyA1OC44MSAyMy40MiA2MS4xMyAyMy40MiA2MS4xMyAxMS43MyA2OC40OSAxMS43MyA2OC40OSAyMy40MiA3Mi40OCAyMy40MiA3Mi40OCAxMS43MyA3MC42MyAxMS43MyA3MC42MyA5LjU1IDcyLjI3IDkuNTVaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PC9nPjxnPjxwYXRoIGQ9Ik0xMzQuNTEgMTguNjMgMTM3LjkxIDE4LjYzIDEzNy45MSAzMS4wNiAxNTEuODQgMzEuMDYgMTUxLjg0IDE4LjYzIDE1NS4yNCAxOC42MyAxNTUuMjQgNDYuMjIgMTUxLjg0IDQ2LjIyIDE1MS44NCAzMy4xOCAxMzcuOTEgMzMuMTggMTM3LjkxIDQ2LjIyIDEzNC41MSA0Ni4yMiAxMzQuNTEgMTguNjNaIiBmaWxsPSIjRkZGRkZGIj48L3BhdGg+PHBhdGggZD0iTTE3Ni4zMSAzMy4zNyAxNzYuMzEgNDYuMjIgMTczLjM0IDQ2LjIyIDE3My4zNCA0My4zM0MxNzIuMDMgNDUuMjYgMTY5Ljc1IDQ2LjYxIDE2Ni4yOCA0Ni42MSAxNjIuODEgNDYuNjEgMTYwLjkyIDQ0LjY0IDE2MC45MiA0MS44NiAxNjAuOTIgMzYuOTYgMTY2LjQ0IDM1Ljg0IDE3My4wNCAzNS4zTDE3My4yNyAzNS4zIDE3My4yNyAzMy40MUMxNzMuMjcgMzEuMDIgMTcyIDI5LjYzIDE2OS4xIDI5LjYzIDE2NC43OCAyOS42MyAxNjEuNzMgMzIuMDIgMTYxLjczIDMyLjAyTDE2Mi4wOCAyOS4yOEMxNjIuMDggMjkuMjggMTY0Ljg2IDI3LjA4IDE2OS4zNyAyNy4wOCAxNzUgMjcuMDggMTc2LjMyIDMwLjE3IDE3Ni4zMiAzMy4zN1pNMTczLjI2IDM4LjY2IDE3My4yNiAzNy4xMiAxNzMuMTEgMzcuMTZDMTY4LjAyIDM3LjYyIDE2NC4yNyAzOC40IDE2NC4yNyA0MS41NiAxNjQuMjcgNDMuMzQgMTY1LjI3IDQ0LjI2IDE2Ny4xNiA0NC4yNiAxNzEuMSA0NC4yNiAxNzMuMjYgNDEuNzUgMTczLjI2IDM4LjY2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMDguNzMgMzMuMDIgMjA4LjczIDQ2LjIyIDIwNS42OCA0Ni4yMiAyMDUuNjggMzMuNDVDMjA1LjY4IDMxLjE3IDIwNC44MyAyOS42MyAyMDIuNTIgMjkuNjMgMTk5LjU1IDI5LjYzIDE5Ny4xNiAzMS45OCAxOTcuMTYgMzUuNzZMMTk3LjE2IDQ2LjIyIDE5NC4xMSA0Ni4yMiAxOTQuMTEgMzMuNDVDMTk0LjExIDMxLjE3IDE5My4zIDI5LjYzIDE5MC45NSAyOS42MyAxODcuOTggMjkuNjMgMTg1LjYyIDMxLjk4IDE4NS42MiAzNS43NkwxODUuNjIgNDYuMjIgMTgyLjUzIDQ2LjIyIDE4Mi41MyAyNy40NyAxODUuNDIgMjcuNDcgMTg1LjQyIDMwLjcxQzE4Ni43MyAyOC41MSAxODguOTcgMjcuMDggMTkxLjc5IDI3LjA4IDE5NC42MSAyNy4wOCAxOTYuMzQgMjguNDcgMTk2LjkyIDMwLjg2IDE5OC4xOSAyOC41NCAyMDAuNDcgMjcuMDggMjAzLjM2IDI3LjA4IDIwNy4wNiAyNy4wOCAyMDguNzIgMjkuMzIgMjA4LjcyIDMzLjAyWiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzEuNjkgMzYuODVDMjMxLjY5IDQzLjQ5IDIyOC4wMiA0Ni41NyAyMjMuODkgNDYuNTcgMjIxIDQ2LjU3IDIxOS4wMyA0NS4yNiAyMTcuODMgNDMuMzNMMjE3LjgzIDQ2LjIyIDIxNC45NCA0Ni4yMiAyMTQuOTQgMTguNjMgMjE3Ljk1IDE4LjYzIDIxNy45NSAzMC41NUMyMTkuMjIgMjguNDcgMjIxLjM1IDI3LjA4IDIyNC4yOCAyNy4wOCAyMjguNjggMjcuMDggMjMxLjY5IDMwLjI4IDIzMS42OSAzNi44NFpNMjI4LjQxIDM2Ljg5QzIyOC40MSAzMS45MSAyMjYuNzkgMjkuNTYgMjIzLjQ3IDI5LjU2IDIyMC40MiAyOS41NiAyMTcuOTUgMzEuOTkgMjE3Ljk1IDM2Ljg5IDIxNy45NSA0MS43OSAyMjAuMyA0NC4xNCAyMjMuMzUgNDQuMTQgMjI2LjY3IDQ0LjE0IDIyOC40MSA0MS45OCAyMjguNDEgMzYuODlaIiBmaWxsPSIjRkZGRkZGIj48L3BhdGg+PHBhdGggZD0iTTI1Mi42NSAyNy40NyAyNTIuNjUgNDYuMjIgMjQ5Ljc2IDQ2LjIyIDI0OS43NiA0Mi45NEMyNDguMzcgNDUuMTggMjQ1Ljk0IDQ2LjYxIDI0Mi44OSA0Ni42MSAyMzguOTUgNDYuNjEgMjM3LjE4IDQ0LjM3IDIzNy4xOCA0MC42N0wyMzcuMTggMjcuNDcgMjQwLjI3IDI3LjQ3IDI0MC4yNyA0MC4yNEMyNDAuMjcgNDIuNTIgMjQxLjE2IDQ0LjA2IDI0My43NCA0NC4wNiAyNDYuODcgNDQuMDYgMjQ5LjU3IDQxLjcxIDI0OS41NyAzNy45MkwyNDkuNTcgMjcuNDYgMjUyLjY2IDI3LjQ2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yNjkuOTggMzAuNTZDMjY5Ljk4IDMwLjU2IDI2OS4yNSAzMC4zMyAyNjguMDEgMzAuMzMgMjY0LjgxIDMwLjMzIDI2Mi4xNCAzMy4xNSAyNjIuMTQgMzcuODJMMjYyLjE0IDQ2LjIzIDI1OS4wNSA0Ni4yMyAyNTkuMDUgMjcuNDcgMjYyLjAyIDI3LjQ3IDI2Mi4wMiAzMi4xQzI2My4zNyAyOS4wOSAyNjUuOCAyNy4wOCAyNjguNSAyNy4wOCAyNjkuMTIgMjcuMDggMjY5LjY2IDI3LjIgMjY5LjY2IDI3LjJMMjY5Ljk3IDMwLjU2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzggMjcuNDcgMjg5Ljc4IDQ2LjkyQzI4OS43OCA1MC40NyAyODcuNzcgNTQuMDIgMjgxLjEgNTQuMDIgMjc2Ljc0IDU0LjAyIDI3NC4zMSA1MS43IDI3NC4zMSA1MS43TDI3My45MiA0OC44NEMyNzMuOTIgNDguODQgMjc2Ljc0IDUxLjM1IDI4MS4yNSA1MS4zNSAyODQuODQgNTEuMzUgMjg2Ljc3IDQ5LjgxIDI4Ni43NyA0Ni45NUwyODYuNzcgNDIuNDdDMjg1LjQ2IDQ0LjQ4IDI4My4zNyA0NS44MyAyODAuNDQgNDUuODMgMjc2LjA0IDQ1LjgzIDI3My4wMyA0Mi43OCAyNzMuMDMgMzYuNDUgMjczLjAzIDMwLjEyIDI3Ni43IDI3LjA3IDI4MC44MiAyNy4wNyAyODMuNzEgMjcuMDcgMjg1LjY0IDI4LjMxIDI4Ni44NCAzMC4yTDI4Ni44NCAyNy40NiAyODkuNzcgMjcuNDZaTTI4Ni43NyAzNi40MkMyODYuNzcgMzEuNzEgMjg0LjQyIDI5LjUxIDI4MS4zNyAyOS41MSAyNzguMDUgMjkuNTEgMjc2LjMyIDMxLjU5IDI3Ni4zMiAzNi40MiAyNzYuMzIgNDEuMjUgMjc3Ljk0IDQzLjQgMjgxLjI2IDQzLjQgMjg0LjMxIDQzLjQgMjg2Ljc4IDQxLjEyIDI4Ni43OCAzNi40MloiIGZpbGw9IiNGRkZGRkYiPjwvcGF0aD48L2c+PC9zdmc+" alt="Hamburg">
@@ -135,10 +135,12 @@ select.form-control { appearance: auto; }
         <div data-show-if="index_proximity=Household"><div class="form-group" id="wrap-index_smear"><label for="index_smear">Sputum-Abstrichbefund des Indexfalls („Negativ“ wählen, wenn der Indexfall keine Lungenbeteiligung hatte)</label><select id="index_smear" name="index_smear" class="form-control"><option value="Negative" selected>Negativ</option><option value="Positive">Positiv</option></select></div></div>
       </div>
 
+      <div data-show-if="contact=No">
       <div class="form-group" id="wrap-migrant"><label for="migrant">Wurde die untersuchte Person im Ausland geboren?</label><select id="migrant" name="migrant" class="form-control"><option value="No" selected>Nein</option><option value="Yes">Ja</option></select></div>
       <div data-show-if="migrant=Yes">
         <div class="form-group" id="wrap-country"><label for="country">Geburtsland</label><select id="country" class="form-control"></select></div>
         <div class="form-group" id="wrap-entry_date"><label for="entry_date">Ungefähres Datum der Einreise (oder der Rückkehr nach einem längeren Aufenthalt im Geburtsland, z. B. über 3 Monate)</label><input id="entry_date" type="date" class="form-control"></div>
+      </div>
       </div>
 
       <div class="form-group" id="wrap-hiv"><label for="hiv">Lebt die untersuchte Person mit HIV?</label><select id="hiv" name="hiv" class="form-control"><option value="No" selected>Nein</option><option value="Yes">Ja</option></select></div>
@@ -147,7 +149,7 @@ select.form-control { appearance: auto; }
       <div id="form-errors" class="tool-errors" role="alert" aria-live="polite"></div>
       <button class="btn btn-default" id="download" type="button" hidden>Bericht herunterladen</button>
       <button class="btn btn-default" id="clear" type="reset">Alle Eingaben löschen</button>
-      <p class="version">Version 1.11 des Offline-Nachbaus. Die klinische Beurteilung bleibt immer erforderlich.</p>
+      <p class="version">Version 1.15 des Offline-Nachbaus. Die klinische Beurteilung bleibt immer erforderlich.</p>
     </form>
   </div>
   <div>
@@ -466,6 +468,7 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
   var countrySel = $('country');
   var namen = Object.keys(window.PTB_TB_INCIDENCE.byCountry).map(function (k) { return { key: k, de: window.PTB_LAND_DE[k] || k }; });
   namen.sort(function (a, b) { return a.de.localeCompare(b.de, 'de'); });
+  var ph = document.createElement('option'); ph.value = ''; ph.textContent = '– bitte wählen –'; ph.selected = true; countrySel.appendChild(ph);
   namen.forEach(function (n) {
     var o = document.createElement('option');
     o.value = n.key; o.textContent = n.de;
@@ -476,7 +479,7 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
   var deDate = function (d) { return d.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }); };
   var minDate = new Date(today); minDate.setFullYear(today.getFullYear() - 19);
   var dateEl = $('entry_date');
-  dateEl.min = iso(minDate); dateEl.max = iso(today); dateEl.value = iso(today);
+  dateEl.min = iso(minDate); dateEl.max = iso(today); dateEl.value = '';
 
   function refresh() { F.refreshConditions(form); }
   form.addEventListener('change', refresh);
@@ -494,7 +497,8 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
       tspot: { done: false },
       tst: { done: false },
       contact: $('contact').value, proximity: $('index_proximity').value, smear: $('index_proximity').value === 'Household' ? $('index_smear').value : 'Negative',
-      migrant: $('migrant').value, country: countrySel.value,
+      // Bei Kontakt hat die Kontaktgruppe im Modell Vorrang; Herkunft und Einreisedatum werden dann nicht abgefragt und nicht verwendet.
+      migrant: $('contact').value === 'Yes' ? 'No' : $('migrant').value, country: countrySel.value,
       entryDate: dateEl.value ? new Date(dateEl.value + 'T00:00:00') : null,
       hiv: $('hiv').value, transplant: $('transplant').value,
     };
@@ -559,7 +563,7 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
       }
     }
     return '<p class="result-note mitte">Die Darstellung zeigt die vorhergesagten Verläufe für 100 Personen mit den gewählten Angaben nach 2 Jahren ohne präventive Behandlung.</p>' +
-      '<div class="legend" style="justify-content:center"><span><i style="background:#bfcbd8"></i>Gesund</span><span><i style="background:#e10019"></i>TB</span></div>' +
+      '<div class="legend" style="justify-content:center"><span><i style="background:#2e9b4e"></i>Gesund</span><span><i style="background:#e10019"></i>TB</span></div>' +
       '<div class="icon-array" role="img" aria-label="' + tb + ' von 100 Personen erkranken an TB">' + cells + '</div>' +
       '<p class="result-note mitte">Die geschätzte Anzahl der Personen, die behandelt werden müssen, um 1 TB-Erkrankung zu verhindern (Number needed to treat): ' + nnt(pred) + '</p>';
   }
@@ -600,7 +604,7 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
   function calc() {
     var input = readInput();
     if (isNaN(input.age) || isNaN(input.qfn.tbag)) { clearResults(); return; }
-    if (input.migrant === 'Yes' && (!input.entryDate || isNaN(input.entryDate))) { clearResults(); return; }
+    if (input.migrant === 'Yes' && (!input.country || !input.entryDate || isNaN(input.entryDate))) { clearResults(); return; }
     var errors = validate(input);
     var errBox = $('form-errors');
     if (errors.length) {
@@ -625,7 +629,7 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
   }
   form.addEventListener('submit', function (e) { e.preventDefault(); calc(); if (window.innerWidth < 768) results.scrollIntoView({ behavior: 'smooth' }); });
   form.addEventListener('reset', function () {
-    setTimeout(function () { dateEl.value = iso(today); refresh(); calc(); $('age').focus(); }, 0);
+    setTimeout(function () { dateEl.value = ''; refresh(); calc(); $('age').focus(); }, 0);
   });
   form.addEventListener('input', calc);
   form.addEventListener('change', calc);

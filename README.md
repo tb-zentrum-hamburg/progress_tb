@@ -20,6 +20,10 @@ Literatur: Gupta RK et al. Discovery and validation of a personalized risk predi
 
 | Version | Änderung |
 | --- | --- |
+| 1.15 | Versionsnummer steht im Seitenkopf neben dem Titel |
+| 1.14 | Bei Kontakt = Ja werden die Fragen zu Geburtsland und Einreise ausgeblendet und nicht mehr verlangt (im Modell hat die Kontaktgruppe Vorrang) |
+| 1.13 | „Verläufe für 100 Personen“: Felder nur noch rot (TB) oder grün (gesund) |
+| 1.12 | Ergebnisbereich scrollt mit der Seite (nicht mehr fixiert); Geburtsland und Einreisedatum sind nicht mehr vorausgefüllt (Auswahl „– bitte wählen –“, Datum leer) |
 | 1.11 | Knopf „Alle Eingaben löschen“; das Alter ist nicht mehr vorbelegt (Auswahl „– bitte wählen –“), das QuantiFERON-Feld startet leer |
 | 1.10 | Laufende Risikoberechnung: Das Ergebnis wird bei jeder Änderung im Formular sofort aktualisiert, die Schaltfläche „Risiko berechnen“ entfällt |
 | 1.9 | Untertitel und Achsenbeschriftung ohne „latent“ (nur „TB-Infektion“) |
