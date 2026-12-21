@@ -20,6 +20,7 @@ Literatur: Gupta RK et al. Discovery and validation of a personalized risk predi
 
 | Version | Änderung |
 | --- | --- |
+| 1.16 | Ergebnisbereich bleibt beim Scrollen im Bild (sticky, bei kleinen Fenstern mit eigenem Scrollbereich); Fehler aus 1.12 behoben |
 | 1.15 | Versionsnummer steht im Seitenkopf neben dem Titel |
 | 1.14 | Bei Kontakt = Ja werden die Fragen zu Geburtsland und Einreise ausgeblendet und nicht mehr verlangt (im Modell hat die Kontaktgruppe Vorrang) |
 | 1.13 | „Verläufe für 100 Personen“: Felder nur noch rot (TB) oder grün (gesund) |
