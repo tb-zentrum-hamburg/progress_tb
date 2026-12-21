@@ -20,6 +20,9 @@ Literatur: Gupta RK et al. Discovery and validation of a personalized risk predi
 
 | Version | Änderung |
 | --- | --- |
+| 1.19 | Urheberhinweis: Der Nachbau wurde von Christian Schwarzbach mithilfe von CraftAnything und Claude per Reverse Engineering erstellt (Seitenfuß der Seite, nicht im PDF-Bericht) |
+| 1.18 | Bericht wird als PDF (A4, eine Seite) heruntergeladen statt als HTML: Ergebnis, Diagramm, Personen-Grafik, verwendete Angaben, Hinweise und Literatur |
+| 1.17 | Fixierung des Ergebnisbereichs per Skript statt per CSS-Sticky, damit sie auch im HP Sure Click Browser funktioniert |
 | 1.16 | Ergebnisbereich bleibt beim Scrollen im Bild (sticky, bei kleinen Fenstern mit eigenem Scrollbereich); Fehler aus 1.12 behoben |
 | 1.15 | Versionsnummer steht im Seitenkopf neben dem Titel |
 | 1.14 | Bei Kontakt = Ja werden die Fragen zu Geburtsland und Einreise ausgeblendet und nicht mehr verlangt (im Modell hat die Kontaktgruppe Vorrang) |

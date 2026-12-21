@@ -68,7 +68,7 @@ select.form-control { appearance: auto; }
 
 /* Ergebnisse */
 .tool-results:empty { background: var(--weiss); }
-@media (min-width: 768px) { .tool-results:not(:empty) { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; } }
+@media (min-width: 768px) { .tool-results:not(:empty) { max-height: calc(100vh - 32px); overflow-y: auto; will-change: transform; } }
 .tool-results:empty::before { content: 'Wählen Sie das Alter und geben Sie den QuantiFERON-Wert ein. Das Ergebnis erscheint hier und wird bei jeder Änderung sofort neu berechnet.'; display: block; color: var(--dunkelblau); padding: 48px 24px; text-align: left; }
 .result-headline { background: var(--weiss); font-family: var(--font-hamburg); font-size: 20px; line-height: 1.5; margin: 0 0 24px; padding: 20px 24px; }
 .result-headline strong { font-weight: 700; color: var(--rot); }
@@ -107,7 +107,7 @@ select.form-control { appearance: auto; }
   <div class="kopf">
     <div class="wrap">
       <div>
-        <h1>ProgressTB <span class="ver">Version 1.16</span></h1>
+        <h1>ProgressTB <span class="ver">Version 1.19</span></h1>
         <p>Risikorechner für die Entwicklung einer Tuberkulose bei TB-Infektion</p>
       </div>
       <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjg5Ljc4IDU0LjAyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iYSIgb3ZlcmZsb3c9ImhpZGRlbiI+PGRlZnM+PC9kZWZzPjxnPjxwYXRoIGQ9Ik0xMTMuNTMgNDYuMDQgMTEzLjc5IDQ1Ljk3IDExMy43OSA0OC42MkM5MS40OSA1NC44MSA3NS4zOCA1My4xMSA1My4xMSA0OC42OCAzMy44OCA0NC44NiAxOS4yNSA0Mi4wNiA3LjEwNTQzZS0xNSA0OC42NUw3LjEwNTQzZS0xNSA0NS45NUMxOS4zIDM5LjUyIDM0LjM2IDQyLjM1IDUzLjYxIDQ2LjE4IDc1LjM3IDUwLjUgOTEuMzUgNTIuMyAxMTMuNTMgNDYuMDVMMTEzLjUzIDQ2LjA1WiIgZmlsbD0iIzU2ODVDNCI+PC9wYXRoPjxwYXRoIGQ9Ik04MS4xNSA0Ni44MSA4MS4wNiAzOC40NEM4MS4wNiAzNS45MiA3OS4wMiAzMy44OCA3Ni41IDMzLjg4IDczLjk4IDMzLjg4IDcxLjk0IDM1LjkyIDcxLjk0IDM4LjQ0TDcxLjg2IDQ2LjA0QzY2Ljk1IDQ1LjQ1IDYyLjE5IDQ0LjY0IDU3LjUgNDMuNzggNTkuNTEgMzguMjIgNjAuNTMgMzMuNzggNjAuOTUgMjcuNDdMOTIuMDUgMjcuNDdDOTIuNDkgMzQuMDUgOTMuOTcgNDAuMjUgOTYuMjEgNDYuNDIgOTAuOTggNDYuOTYgODUuOTcgNDcuMDQgODEuMTQgNDYuODJMODEuMTQgNDYuODJaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTY3LjI5IDguOTQgNjUuNjQgOC45NCA2NC44MSAxMC4zNyA2My45OCA4Ljk0IDYyLjMzIDguOTQgNjMuMTYgNy41MSA2Mi4zMyA2LjA4IDYzLjk4IDYuMDggNjQuODEgNC42NSA2NS42NCA2LjA4IDY3LjI5IDYuMDggNjYuNDYgNy41MSA2Ny4yOSA4Ljk0IDY3LjI5IDguOTRaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTkwLjcgOC45NCA4OS4wNSA4Ljk0IDg4LjIyIDEwLjM3IDg3LjQgOC45NCA4NS43NSA4Ljk0IDg2LjU3IDcuNTEgODUuNzUgNi4wOCA4Ny40IDYuMDggODguMjIgNC42NSA4OS4wNSA2LjA4IDkwLjcgNi4wOCA4OS44OCA3LjUxIDkwLjcgOC45NCA5MC43IDguOTRaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTcyLjI3IDkuNTUgNzIuMjcgOS40QzcyLjI3IDcuNCA3My42NyA1LjcyIDc1LjU0IDUuMjlMNzUuNTQgMy40NiA3NCAzLjQ2IDc0IDEuNzUgNzUuNTQgMS43NSA3NS41NCAwIDc3LjQ5IDAgNzcuNDkgMS43NSA3OS4wMyAxLjc1IDc5LjAzIDMuNDYgNzcuNDkgMy40NiA3Ny40OSA1LjI4Qzc5LjQ4IDUuNzIgODAuNjUgNy41IDgwLjc2IDkuNTVMODIuNDEgOS41NSA4Mi40MSAxMS43MyA4MC41NiAxMS43MyA4MC41NiAyMy40MiA4NC41NSAyMy40MiA4NC41NSAxMS43MyA5MS45MSAxMS43MyA5MS45MSAyMy40MiA5NC4yMyAyMy40MiA5NC4yMyAyNS42NyA1OC44MSAyNS42NyA1OC44MSAyMy40MiA2MS4xMyAyMy40MiA2MS4xMyAxMS43MyA2OC40OSAxMS43MyA2OC40OSAyMy40MiA3Mi40OCAyMy40MiA3Mi40OCAxMS43MyA3MC42MyAxMS43MyA3MC42MyA5LjU1IDcyLjI3IDkuNTVaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PC9nPjxnPjxwYXRoIGQ9Ik0xMzQuNTEgMTguNjMgMTM3LjkxIDE4LjYzIDEzNy45MSAzMS4wNiAxNTEuODQgMzEuMDYgMTUxLjg0IDE4LjYzIDE1NS4yNCAxOC42MyAxNTUuMjQgNDYuMjIgMTUxLjg0IDQ2LjIyIDE1MS44NCAzMy4xOCAxMzcuOTEgMzMuMTggMTM3LjkxIDQ2LjIyIDEzNC41MSA0Ni4yMiAxMzQuNTEgMTguNjNaIiBmaWxsPSIjRkZGRkZGIj48L3BhdGg+PHBhdGggZD0iTTE3Ni4zMSAzMy4zNyAxNzYuMzEgNDYuMjIgMTczLjM0IDQ2LjIyIDE3My4zNCA0My4zM0MxNzIuMDMgNDUuMjYgMTY5Ljc1IDQ2LjYxIDE2Ni4yOCA0Ni42MSAxNjIuODEgNDYuNjEgMTYwLjkyIDQ0LjY0IDE2MC45MiA0MS44NiAxNjAuOTIgMzYuOTYgMTY2LjQ0IDM1Ljg0IDE3My4wNCAzNS4zTDE3My4yNyAzNS4zIDE3My4yNyAzMy40MUMxNzMuMjcgMzEuMDIgMTcyIDI5LjYzIDE2OS4xIDI5LjYzIDE2NC43OCAyOS42MyAxNjEuNzMgMzIuMDIgMTYxLjczIDMyLjAyTDE2Mi4wOCAyOS4yOEMxNjIuMDggMjkuMjggMTY0Ljg2IDI3LjA4IDE2OS4zNyAyNy4wOCAxNzUgMjcuMDggMTc2LjMyIDMwLjE3IDE3Ni4zMiAzMy4zN1pNMTczLjI2IDM4LjY2IDE3My4yNiAzNy4xMiAxNzMuMTEgMzcuMTZDMTY4LjAyIDM3LjYyIDE2NC4yNyAzOC40IDE2NC4yNyA0MS41NiAxNjQuMjcgNDMuMzQgMTY1LjI3IDQ0LjI2IDE2Ny4xNiA0NC4yNiAxNzEuMSA0NC4yNiAxNzMuMjYgNDEuNzUgMTczLjI2IDM4LjY2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMDguNzMgMzMuMDIgMjA4LjczIDQ2LjIyIDIwNS42OCA0Ni4yMiAyMDUuNjggMzMuNDVDMjA1LjY4IDMxLjE3IDIwNC44MyAyOS42MyAyMDIuNTIgMjkuNjMgMTk5LjU1IDI5LjYzIDE5Ny4xNiAzMS45OCAxOTcuMTYgMzUuNzZMMTk3LjE2IDQ2LjIyIDE5NC4xMSA0Ni4yMiAxOTQuMTEgMzMuNDVDMTk0LjExIDMxLjE3IDE5My4zIDI5LjYzIDE5MC45NSAyOS42MyAxODcuOTggMjkuNjMgMTg1LjYyIDMxLjk4IDE4NS42MiAzNS43NkwxODUuNjIgNDYuMjIgMTgyLjUzIDQ2LjIyIDE4Mi41MyAyNy40NyAxODUuNDIgMjcuNDcgMTg1LjQyIDMwLjcxQzE4Ni43MyAyOC41MSAxODguOTcgMjcuMDggMTkxLjc5IDI3LjA4IDE5NC42MSAyNy4wOCAxOTYuMzQgMjguNDcgMTk2LjkyIDMwLjg2IDE5OC4xOSAyOC41NCAyMDAuNDcgMjcuMDggMjAzLjM2IDI3LjA4IDIwNy4wNiAyNy4wOCAyMDguNzIgMjkuMzIgMjA4LjcyIDMzLjAyWiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzEuNjkgMzYuODVDMjMxLjY5IDQzLjQ5IDIyOC4wMiA0Ni41NyAyMjMuODkgNDYuNTcgMjIxIDQ2LjU3IDIxOS4wMyA0NS4yNiAyMTcuODMgNDMuMzNMMjE3LjgzIDQ2LjIyIDIxNC45NCA0Ni4yMiAyMTQuOTQgMTguNjMgMjE3Ljk1IDE4LjYzIDIxNy45NSAzMC41NUMyMTkuMjIgMjguNDcgMjIxLjM1IDI3LjA4IDIyNC4yOCAyNy4wOCAyMjguNjggMjcuMDggMjMxLjY5IDMwLjI4IDIzMS42OSAzNi44NFpNMjI4LjQxIDM2Ljg5QzIyOC40MSAzMS45MSAyMjYuNzkgMjkuNTYgMjIzLjQ3IDI5LjU2IDIyMC40MiAyOS41NiAyMTcuOTUgMzEuOTkgMjE3Ljk1IDM2Ljg5IDIxNy45NSA0MS43OSAyMjAuMyA0NC4xNCAyMjMuMzUgNDQuMTQgMjI2LjY3IDQ0LjE0IDIyOC40MSA0MS45OCAyMjguNDEgMzYuODlaIiBmaWxsPSIjRkZGRkZGIj48L3BhdGg+PHBhdGggZD0iTTI1Mi42NSAyNy40NyAyNTIuNjUgNDYuMjIgMjQ5Ljc2IDQ2LjIyIDI0OS43NiA0Mi45NEMyNDguMzcgNDUuMTggMjQ1Ljk0IDQ2LjYxIDI0Mi44OSA0Ni42MSAyMzguOTUgNDYuNjEgMjM3LjE4IDQ0LjM3IDIzNy4xOCA0MC42N0wyMzcuMTggMjcuNDcgMjQwLjI3IDI3LjQ3IDI0MC4yNyA0MC4yNEMyNDAuMjcgNDIuNTIgMjQxLjE2IDQ0LjA2IDI0My43NCA0NC4wNiAyNDYuODcgNDQuMDYgMjQ5LjU3IDQxLjcxIDI0OS41NyAzNy45MkwyNDkuNTcgMjcuNDYgMjUyLjY2IDI3LjQ2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yNjkuOTggMzAuNTZDMjY5Ljk4IDMwLjU2IDI2OS4yNSAzMC4zMyAyNjguMDEgMzAuMzMgMjY0LjgxIDMwLjMzIDI2Mi4xNCAzMy4xNSAyNjIuMTQgMzcuODJMMjYyLjE0IDQ2LjIzIDI1OS4wNSA0Ni4yMyAyNTkuMDUgMjcuNDcgMjYyLjAyIDI3LjQ3IDI2Mi4wMiAzMi4xQzI2My4zNyAyOS4wOSAyNjUuOCAyNy4wOCAyNjguNSAyNy4wOCAyNjkuMTIgMjcuMDggMjY5LjY2IDI3LjIgMjY5LjY2IDI3LjJMMjY5Ljk3IDMwLjU2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzggMjcuNDcgMjg5Ljc4IDQ2LjkyQzI4OS43OCA1MC40NyAyODcuNzcgNTQuMDIgMjgxLjEgNTQuMDIgMjc2Ljc0IDU0LjAyIDI3NC4zMSA1MS43IDI3NC4zMSA1MS43TDI3My45MiA0OC44NEMyNzMuOTIgNDguODQgMjc2Ljc0IDUxLjM1IDI4MS4yNSA1MS4zNSAyODQuODQgNTEuMzUgMjg2Ljc3IDQ5LjgxIDI4Ni43NyA0Ni45NUwyODYuNzcgNDIuNDdDMjg1LjQ2IDQ0LjQ4IDI4My4zNyA0NS44MyAyODAuNDQgNDUuODMgMjc2LjA0IDQ1LjgzIDI3My4wMyA0Mi43OCAyNzMuMDMgMzYuNDUgMjczLjAzIDMwLjEyIDI3Ni43IDI3LjA3IDI4MC44MiAyNy4wNyAyODMuNzEgMjcuMDcgMjg1LjY0IDI4LjMxIDI4Ni44NCAzMC4yTDI4Ni44NCAyNy40NiAyODkuNzcgMjcuNDZaTTI4Ni43NyAzNi40MkMyODYuNzcgMzEuNzEgMjg0LjQyIDI5LjUxIDI4MS4zNyAyOS41MSAyNzguMDUgMjkuNTEgMjc2LjMyIDMxLjU5IDI3Ni4zMiAzNi40MiAyNzYuMzIgNDEuMjUgMjc3Ljk0IDQzLjQgMjgxLjI2IDQzLjQgMjg0LjMxIDQzLjQgMjg2Ljc4IDQxLjEyIDI4Ni43OCAzNi40MloiIGZpbGw9IiNGRkZGRkYiPjwvcGF0aD48L2c+PC9zdmc+" alt="Hamburg">
@@ -148,9 +148,9 @@ select.form-control { appearance: auto; }
       <div class="form-group" id="wrap-transplant"><label for="transplant">Hat die untersuchte Person eine Organ- oder Stammzelltransplantation erhalten?</label><select id="transplant" name="transplant" class="form-control"><option value="No" selected>Nein</option><option value="Yes">Ja</option></select></div>
 
       <div id="form-errors" class="tool-errors" role="alert" aria-live="polite"></div>
-      <button class="btn btn-default" id="download" type="button" hidden>Bericht herunterladen</button>
+      <button class="btn btn-default" id="download" type="button" hidden>Bericht als PDF herunterladen</button>
       <button class="btn btn-default" id="clear" type="reset">Alle Eingaben löschen</button>
-      <p class="version">Version 1.16 des Offline-Nachbaus. Die klinische Beurteilung bleibt immer erforderlich.</p>
+      <p class="version">Version 1.19 des Offline-Nachbaus. Die klinische Beurteilung bleibt immer erforderlich.</p>
     </form>
   </div>
   <div style="align-self: stretch;">
@@ -166,6 +166,7 @@ select.form-control { appearance: auto; }
       <p>ProgressTB ist ein deutscher Offline-Nachbau des Risikorechners von periskope.org/tb (PERISKOPE-TB-Modell). Das Original finden Sie unter <a href="https://periskope.org/tb">periskope.org/tb</a>.</p>
       <p>© Original: <a href="https://periskope.org/tb">periskope.org/tb</a>. Die Rechte am Modell, an den Modellparametern und am Originalrechner liegen bei den Urhebern des Originals. Bitte zitieren Sie bei Verwendung die Originalarbeit zu PERISKOPE-TB (siehe Literatur). Die WHO-Inzidenzdaten stammen aus dem Replikationscode der Modellautoren.</p>
       <p><strong>Literatur:</strong> Gupta RK, Calderwood CJ, Yavlinsky A, Krutikov M, Quartagno M, Aichelburg MC, Altet N, Diel R, Dobler CC, Dominguez J, Doyle JS, Erkens C, Geis S, Haldar P, Hauri AM, Hermansen T, Johnston JC, Lange C, Lange B, van Leth F, Muñoz L, Roder C, Romanowski K, Roth D, Sester M, Sloot R, Sotgiu G, Woltmann G, Yoshiyama T, Zellweger JP, Zenner D, Aldridge RW, Copas A, Rangaka MX, Lipman M, Noursadeghi M, Abubakar I. Discovery and validation of a personalized risk predictor for incident tuberculosis in low transmission settings. Nat Med. 2020;26(12):1941–1949. doi: <a href="https://doi.org/10.1038/s41591-020-1076-0">10.1038/s41591-020-1076-0</a>. PMID 33077958.</p>
+      <p>Dieser Nachbau wurde von Christian Schwarzbach mithilfe von CraftAnything und Claude per Reverse Engineering des Originalrechners erstellt.</p>
       <p>Zur Anwendung im Tuberkulose-Zentrum Hamburg. Die klinische Beurteilung bleibt immer erforderlich.</p>
     </div>
     <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjg5Ljc4IDU0LjAyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iYSIgb3ZlcmZsb3c9ImhpZGRlbiI+PGRlZnM+PC9kZWZzPjxnPjxwYXRoIGQ9Ik0xMTMuNTMgNDYuMDQgMTEzLjc5IDQ1Ljk3IDExMy43OSA0OC42MkM5MS40OSA1NC44MSA3NS4zOCA1My4xMSA1My4xMSA0OC42OCAzMy44OCA0NC44NiAxOS4yNSA0Mi4wNiA3LjEwNTQzZS0xNSA0OC42NUw3LjEwNTQzZS0xNSA0NS45NUMxOS4zIDM5LjUyIDM0LjM2IDQyLjM1IDUzLjYxIDQ2LjE4IDc1LjM3IDUwLjUgOTEuMzUgNTIuMyAxMTMuNTMgNDYuMDVMMTEzLjUzIDQ2LjA1WiIgZmlsbD0iIzU2ODVDNCI+PC9wYXRoPjxwYXRoIGQ9Ik04MS4xNSA0Ni44MSA4MS4wNiAzOC40NEM4MS4wNiAzNS45MiA3OS4wMiAzMy44OCA3Ni41IDMzLjg4IDczLjk4IDMzLjg4IDcxLjk0IDM1LjkyIDcxLjk0IDM4LjQ0TDcxLjg2IDQ2LjA0QzY2Ljk1IDQ1LjQ1IDYyLjE5IDQ0LjY0IDU3LjUgNDMuNzggNTkuNTEgMzguMjIgNjAuNTMgMzMuNzggNjAuOTUgMjcuNDdMOTIuMDUgMjcuNDdDOTIuNDkgMzQuMDUgOTMuOTcgNDAuMjUgOTYuMjEgNDYuNDIgOTAuOTggNDYuOTYgODUuOTcgNDcuMDQgODEuMTQgNDYuODJMODEuMTQgNDYuODJaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTY3LjI5IDguOTQgNjUuNjQgOC45NCA2NC44MSAxMC4zNyA2My45OCA4Ljk0IDYyLjMzIDguOTQgNjMuMTYgNy41MSA2Mi4zMyA2LjA4IDYzLjk4IDYuMDggNjQuODEgNC42NSA2NS42NCA2LjA4IDY3LjI5IDYuMDggNjYuNDYgNy41MSA2Ny4yOSA4Ljk0IDY3LjI5IDguOTRaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTkwLjcgOC45NCA4OS4wNSA4Ljk0IDg4LjIyIDEwLjM3IDg3LjQgOC45NCA4NS43NSA4Ljk0IDg2LjU3IDcuNTEgODUuNzUgNi4wOCA4Ny40IDYuMDggODguMjIgNC42NSA4OS4wNSA2LjA4IDkwLjcgNi4wOCA4OS44OCA3LjUxIDkwLjcgOC45NCA5MC43IDguOTRaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PHBhdGggZD0iTTcyLjI3IDkuNTUgNzIuMjcgOS40QzcyLjI3IDcuNCA3My42NyA1LjcyIDc1LjU0IDUuMjlMNzUuNTQgMy40NiA3NCAzLjQ2IDc0IDEuNzUgNzUuNTQgMS43NSA3NS41NCAwIDc3LjQ5IDAgNzcuNDkgMS43NSA3OS4wMyAxLjc1IDc5LjAzIDMuNDYgNzcuNDkgMy40NiA3Ny40OSA1LjI4Qzc5LjQ4IDUuNzIgODAuNjUgNy41IDgwLjc2IDkuNTVMODIuNDEgOS41NSA4Mi40MSAxMS43MyA4MC41NiAxMS43MyA4MC41NiAyMy40MiA4NC41NSAyMy40MiA4NC41NSAxMS43MyA5MS45MSAxMS43MyA5MS45MSAyMy40MiA5NC4yMyAyMy40MiA5NC4yMyAyNS42NyA1OC44MSAyNS42NyA1OC44MSAyMy40MiA2MS4xMyAyMy40MiA2MS4xMyAxMS43MyA2OC40OSAxMS43MyA2OC40OSAyMy40MiA3Mi40OCAyMy40MiA3Mi40OCAxMS43MyA3MC42MyAxMS43MyA3MC42MyA5LjU1IDcyLjI3IDkuNTVaIiBmaWxsPSIjRTEwMDE5Ij48L3BhdGg+PC9nPjxnPjxwYXRoIGQ9Ik0xMzQuNTEgMTguNjMgMTM3LjkxIDE4LjYzIDEzNy45MSAzMS4wNiAxNTEuODQgMzEuMDYgMTUxLjg0IDE4LjYzIDE1NS4yNCAxOC42MyAxNTUuMjQgNDYuMjIgMTUxLjg0IDQ2LjIyIDE1MS44NCAzMy4xOCAxMzcuOTEgMzMuMTggMTM3LjkxIDQ2LjIyIDEzNC41MSA0Ni4yMiAxMzQuNTEgMTguNjNaIiBmaWxsPSIjRkZGRkZGIj48L3BhdGg+PHBhdGggZD0iTTE3Ni4zMSAzMy4zNyAxNzYuMzEgNDYuMjIgMTczLjM0IDQ2LjIyIDE3My4zNCA0My4zM0MxNzIuMDMgNDUuMjYgMTY5Ljc1IDQ2LjYxIDE2Ni4yOCA0Ni42MSAxNjIuODEgNDYuNjEgMTYwLjkyIDQ0LjY0IDE2MC45MiA0MS44NiAxNjAuOTIgMzYuOTYgMTY2LjQ0IDM1Ljg0IDE3My4wNCAzNS4zTDE3My4yNyAzNS4zIDE3My4yNyAzMy40MUMxNzMuMjcgMzEuMDIgMTcyIDI5LjYzIDE2OS4xIDI5LjYzIDE2NC43OCAyOS42MyAxNjEuNzMgMzIuMDIgMTYxLjczIDMyLjAyTDE2Mi4wOCAyOS4yOEMxNjIuMDggMjkuMjggMTY0Ljg2IDI3LjA4IDE2OS4zNyAyNy4wOCAxNzUgMjcuMDggMTc2LjMyIDMwLjE3IDE3Ni4zMiAzMy4zN1pNMTczLjI2IDM4LjY2IDE3My4yNiAzNy4xMiAxNzMuMTEgMzcuMTZDMTY4LjAyIDM3LjYyIDE2NC4yNyAzOC40IDE2NC4yNyA0MS41NiAxNjQuMjcgNDMuMzQgMTY1LjI3IDQ0LjI2IDE2Ny4xNiA0NC4yNiAxNzEuMSA0NC4yNiAxNzMuMjYgNDEuNzUgMTczLjI2IDM4LjY2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMDguNzMgMzMuMDIgMjA4LjczIDQ2LjIyIDIwNS42OCA0Ni4yMiAyMDUuNjggMzMuNDVDMjA1LjY4IDMxLjE3IDIwNC44MyAyOS42MyAyMDIuNTIgMjkuNjMgMTk5LjU1IDI5LjYzIDE5Ny4xNiAzMS45OCAxOTcuMTYgMzUuNzZMMTk3LjE2IDQ2LjIyIDE5NC4xMSA0Ni4yMiAxOTQuMTEgMzMuNDVDMTk0LjExIDMxLjE3IDE5My4zIDI5LjYzIDE5MC45NSAyOS42MyAxODcuOTggMjkuNjMgMTg1LjYyIDMxLjk4IDE4NS42MiAzNS43NkwxODUuNjIgNDYuMjIgMTgyLjUzIDQ2LjIyIDE4Mi41MyAyNy40NyAxODUuNDIgMjcuNDcgMTg1LjQyIDMwLjcxQzE4Ni43MyAyOC41MSAxODguOTcgMjcuMDggMTkxLjc5IDI3LjA4IDE5NC42MSAyNy4wOCAxOTYuMzQgMjguNDcgMTk2LjkyIDMwLjg2IDE5OC4xOSAyOC41NCAyMDAuNDcgMjcuMDggMjAzLjM2IDI3LjA4IDIwNy4wNiAyNy4wOCAyMDguNzIgMjkuMzIgMjA4LjcyIDMzLjAyWiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yMzEuNjkgMzYuODVDMjMxLjY5IDQzLjQ5IDIyOC4wMiA0Ni41NyAyMjMuODkgNDYuNTcgMjIxIDQ2LjU3IDIxOS4wMyA0NS4yNiAyMTcuODMgNDMuMzNMMjE3LjgzIDQ2LjIyIDIxNC45NCA0Ni4yMiAyMTQuOTQgMTguNjMgMjE3Ljk1IDE4LjYzIDIxNy45NSAzMC41NUMyMTkuMjIgMjguNDcgMjIxLjM1IDI3LjA4IDIyNC4yOCAyNy4wOCAyMjguNjggMjcuMDggMjMxLjY5IDMwLjI4IDIzMS42OSAzNi44NFpNMjI4LjQxIDM2Ljg5QzIyOC40MSAzMS45MSAyMjYuNzkgMjkuNTYgMjIzLjQ3IDI5LjU2IDIyMC40MiAyOS41NiAyMTcuOTUgMzEuOTkgMjE3Ljk1IDM2Ljg5IDIxNy45NSA0MS43OSAyMjAuMyA0NC4xNCAyMjMuMzUgNDQuMTQgMjI2LjY3IDQ0LjE0IDIyOC40MSA0MS45OCAyMjguNDEgMzYuODlaIiBmaWxsPSIjRkZGRkZGIj48L3BhdGg+PHBhdGggZD0iTTI1Mi42NSAyNy40NyAyNTIuNjUgNDYuMjIgMjQ5Ljc2IDQ2LjIyIDI0OS43NiA0Mi45NEMyNDguMzcgNDUuMTggMjQ1Ljk0IDQ2LjYxIDI0Mi44OSA0Ni42MSAyMzguOTUgNDYuNjEgMjM3LjE4IDQ0LjM3IDIzNy4xOCA0MC42N0wyMzcuMTggMjcuNDcgMjQwLjI3IDI3LjQ3IDI0MC4yNyA0MC4yNEMyNDAuMjcgNDIuNTIgMjQxLjE2IDQ0LjA2IDI0My43NCA0NC4wNiAyNDYuODcgNDQuMDYgMjQ5LjU3IDQxLjcxIDI0OS41NyAzNy45MkwyNDkuNTcgMjcuNDYgMjUyLjY2IDI3LjQ2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yNjkuOTggMzAuNTZDMjY5Ljk4IDMwLjU2IDI2OS4yNSAzMC4zMyAyNjguMDEgMzAuMzMgMjY0LjgxIDMwLjMzIDI2Mi4xNCAzMy4xNSAyNjIuMTQgMzcuODJMMjYyLjE0IDQ2LjIzIDI1OS4wNSA0Ni4yMyAyNTkuMDUgMjcuNDcgMjYyLjAyIDI3LjQ3IDI2Mi4wMiAzMi4xQzI2My4zNyAyOS4wOSAyNjUuOCAyNy4wOCAyNjguNSAyNy4wOCAyNjkuMTIgMjcuMDggMjY5LjY2IDI3LjIgMjY5LjY2IDI3LjJMMjY5Ljk3IDMwLjU2WiIgZmlsbD0iI0ZGRkZGRiI+PC9wYXRoPjxwYXRoIGQ9Ik0yODkuNzggMjcuNDcgMjg5Ljc4IDQ2LjkyQzI4OS43OCA1MC40NyAyODcuNzcgNTQuMDIgMjgxLjEgNTQuMDIgMjc2Ljc0IDU0LjAyIDI3NC4zMSA1MS43IDI3NC4zMSA1MS43TDI3My45MiA0OC44NEMyNzMuOTIgNDguODQgMjc2Ljc0IDUxLjM1IDI4MS4yNSA1MS4zNSAyODQuODQgNTEuMzUgMjg2Ljc3IDQ5LjgxIDI4Ni43NyA0Ni45NUwyODYuNzcgNDIuNDdDMjg1LjQ2IDQ0LjQ4IDI4My4zNyA0NS44MyAyODAuNDQgNDUuODMgMjc2LjA0IDQ1LjgzIDI3My4wMyA0Mi43OCAyNzMuMDMgMzYuNDUgMjczLjAzIDMwLjEyIDI3Ni43IDI3LjA3IDI4MC44MiAyNy4wNyAyODMuNzEgMjcuMDcgMjg1LjY0IDI4LjMxIDI4Ni44NCAzMC4yTDI4Ni44NCAyNy40NiAyODkuNzcgMjcuNDZaTTI4Ni43NyAzNi40MkMyODYuNzcgMzEuNzEgMjg0LjQyIDI5LjUxIDI4MS4zNyAyOS41MSAyNzguMDUgMjkuNTEgMjc2LjMyIDMxLjU5IDI3Ni4zMiAzNi40MiAyNzYuMzIgNDEuMjUgMjc3Ljk0IDQzLjQgMjgxLjI2IDQzLjQgMjg0LjMxIDQzLjQgMjg2Ljc4IDQxLjEyIDI4Ni43OCAzNi40MloiIGZpbGw9IiNGRkZGRkYiPjwvcGF0aD48L2c+PC9zdmc+" alt="Hamburg">
@@ -580,7 +581,7 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
     return d > 0 ? F.de((1 / d).toFixed(1)) : '–';
   }
 
-  function summary(input, pred) {
+  function summaryRows(input, pred) {
     var land = window.PTB_LAND_DE[input.country] || input.country;
     var rows = [
       ['Alter', input.age + ' Jahre'],
@@ -590,7 +591,10 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
       ['Transplantation', ja(input.transplant)],
     ];
     if (input.migrant === 'Yes') rows.splice(3, 0, ['Geburtsland', land + ', Einreise ' + (input.entryDate ? deDate(input.entryDate) : '?')]);
-    return '<dl class="inputs-used">' + rows.map(function (r) { return '<dt>' + F.escapeHtml(r[0]) + '</dt><dd>' + F.escapeHtml(r[1]) + '</dd>'; }).join('') + '</dl>';
+    return rows;
+  }
+  function summary(input, pred) {
+    return '<dl class="inputs-used">' + summaryRows(input, pred).map(function (r) { return '<dt>' + F.escapeHtml(r[0]) + '</dt><dd>' + F.escapeHtml(r[1]) + '</dd>'; }).join('') + '</dl>';
   }
 
   function clearResults(msgs) {
@@ -636,14 +640,207 @@ window.PTB_LAND_DE = {"Afghanistan": "Afghanistan", "Albania": "Albanien", "Alge
   form.addEventListener('change', calc);
   calc();
 
+  // Ergebnisbereich beim Scrollen im Bild halten. Per Skript statt per CSS-Sticky, damit es auch in Browsern funktioniert, die Sticky nicht umsetzen (z. B. HP Sure Click).
+  var pinTick = false;
+  function pin() {
+    pinTick = false;
+    var col = results.parentElement;
+    if (window.innerWidth < 768 || !results.innerHTML) { results.style.transform = ''; return; }
+    var colTop = col.getBoundingClientRect().top + window.pageYOffset;
+    var maxOff = Math.max(0, col.offsetHeight - results.offsetHeight);
+    var off = Math.max(0, Math.min(maxOff, window.pageYOffset + 16 - colTop));
+    results.style.transform = off ? 'translateY(' + off + 'px)' : '';
+  }
+  function pinSoon() { if (!pinTick) { pinTick = true; (window.requestAnimationFrame || setTimeout)(pin); } }
+  window.addEventListener('scroll', pinSoon, { passive: true });
+  window.addEventListener('resize', pinSoon);
+  form.addEventListener('input', pinSoon);
+  form.addEventListener('change', pinSoon);
+  pin();
+
+  // ---- Bericht als PDF (eigener, minimaler PDF-Erzeuger ohne Bibliothek; läuft vollständig offline) ----
+  var HW = {32:278,33:278,34:355,35:556,36:556,37:889,38:667,39:191,40:333,41:333,42:389,43:584,44:278,45:333,46:278,47:278,58:278,59:278,60:584,61:584,62:584,63:556,64:1015,
+    65:667,66:667,67:722,68:722,69:667,70:611,71:778,72:722,73:278,74:500,75:667,76:556,77:833,78:722,79:778,80:667,81:778,82:722,83:667,84:611,85:722,86:667,87:944,88:667,89:667,90:611,
+    91:278,92:278,93:278,94:469,95:556,96:333,97:556,98:556,99:500,100:556,101:556,102:278,103:556,104:556,105:222,106:222,107:500,108:222,109:833,110:556,111:556,112:556,113:556,114:333,
+    115:500,116:278,117:556,118:500,119:722,120:500,121:500,122:500,123:334,124:260,125:334,126:584 };
+  for (var d0 = 48; d0 <= 57; d0++) HW[d0] = 556;
+  var CP = { '\u2013': 150, '\u2014': 151, '\u201e': 132, '\u201c': 147, '\u201d': 148, '\u2018': 145, '\u2019': 146, '\u2022': 149, '\u20ac': 128, '\u00a0': 32 };
+  var BASE = { 'ä': 'a', 'ö': 'o', 'ü': 'u', 'Ä': 'A', 'Ö': 'O', 'Ü': 'U', 'é': 'e', 'è': 'e', 'á': 'a', 'à': 'a', 'ñ': 'n', 'ß': 'B', '©': 'C' };
+  function enc(s) {
+    var o = '';
+    for (var i = 0; i < s.length; i++) {
+      var ch = s.charAt(i), c = ch.charCodeAt(0);
+      if (CP[ch]) c = CP[ch]; else if (c > 255) c = 63;
+      o += String.fromCharCode(c);
+    }
+    return o;
+  }
+  function esc(s) { return enc(s).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)'); }
+  function tw(s, size, bold) {
+    var w = 0;
+    for (var i = 0; i < s.length; i++) {
+      var ch = s.charAt(i), c = ch.charCodeAt(0);
+      var b = BASE[ch];
+      var u = b ? (b === 'B' ? 611 : b === 'C' ? 737 : HW[b.charCodeAt(0)]) : (CP[ch] === 150 || CP[ch] === 151 ? 556 : (HW[c] || 556));
+      w += u;
+    }
+    return w * size / 1000 * (bold ? 1.07 : 1);
+  }
+  function wrap(s, size, maxW, bold) {
+    var words = s.split(/\s+/), lines = [], cur = '';
+    words.forEach(function (w) {
+      var t = cur ? cur + ' ' + w : w;
+      if (cur && tw(t, size, bold) > maxW) { lines.push(cur); cur = w; } else cur = t;
+    });
+    if (cur) lines.push(cur);
+    return lines;
+  }
+
+  function buildPdf(input, pred) {
+    var PW = 595.28, PH = 841.89, M = 48, CW = PW - 2 * M;
+    var ops = [];
+    var C = { rot: '0.882 0 0.098', dunkel: '0 0.188 0.388', blau: '0.251 0.522 0.749', gruen: '0.18 0.608 0.306', grau: '0.89 0.89 0.89', text: '0.1 0.1 0.1' };
+    function Y(top) { return PH - top; }
+    function text(x, top, s, size, o) {
+      o = o || {};
+      ops.push('BT /' + (o.bold ? 'F2' : 'F1') + ' ' + size + ' Tf ' + (o.color || C.dunkel) + ' rg ' + (o.rot ? '0 1 -1 0 ' + x.toFixed(2) + ' ' + Y(top).toFixed(2) + ' Tm' : '1 0 0 1 ' + x.toFixed(2) + ' ' + Y(top).toFixed(2) + ' Tm') + ' (' + esc(s) + ') Tj ET');
+    }
+    function para(x, top, s, size, maxW, o) {
+      o = o || {};
+      var lead = size * 1.32, lines = wrap(s, size, maxW, o.bold);
+      lines.forEach(function (l, i) {
+        var xx = x;
+        if (o.center) xx = x + (maxW - tw(l, size, o.bold)) / 2;
+        text(xx, top + size + i * lead, l, size, o);
+      });
+      return top + lines.length * lead + (o.after || 0);
+    }
+    function rect(x, top, w, h, col) { ops.push(col + ' rg ' + x.toFixed(2) + ' ' + Y(top + h).toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) + ' re f'); }
+    function rectStroke(x, top, w, h, col, lw) { ops.push(col + ' RG ' + lw + ' w ' + x.toFixed(2) + ' ' + Y(top + h).toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) + ' re S'); }
+    function polyline(pts, col, lw) { ops.push(col + ' RG ' + lw + ' w ' + pts.map(function (p, i) { return p[0].toFixed(2) + ' ' + Y(p[1]).toFixed(2) + (i ? ' l' : ' m'); }).join(' ') + ' S'); }
+    function polygon(pts, col, gs) { ops.push('q /' + gs + ' gs ' + col + ' rg ' + pts.map(function (p, i) { return p[0].toFixed(2) + ' ' + Y(p[1]).toFixed(2) + (i ? ' l' : ' m'); }).join(' ') + ' f Q'); }
+    function seg(x1, t1, x2, t2, col, lw, dash) { ops.push((dash ? '[' + dash + '] 0 d ' : '') + col + ' RG ' + lw + ' w ' + x1.toFixed(2) + ' ' + Y(t1).toFixed(2) + ' m ' + x2.toFixed(2) + ' ' + Y(t2).toFixed(2) + ' l S' + (dash ? ' [] 0 d' : '')); }
+
+    // Kopf
+    rect(0, 0, PW, 62, C.dunkel);
+    text(M, 38, 'ProgressTB – TB-Risikobericht', 20, { bold: true, color: '1 1 1' });
+    var top = 82;
+    top = para(M, top, 'Zur Anwendung im Tuberkulose-Zentrum Hamburg. Die klinische Beurteilung bleibt immer erforderlich.', 9.5, CW, { after: 6 });
+    var w1 = 'Gültigkeitsbereich: Das Modell gilt nur für Länder mit einer TB-Inzidenz von höchstens 20 pro 100.000 Einwohner und Jahr. Hinweis der Originalautoren: Der Rechner auf periskope.org ist nur für Forschungszwecke gedacht, da er nicht UKCA-zertifiziert ist (Stand der Originalseite: Version 2.1 vom 13.04.2026).';
+    var wl = wrap(w1, 8.5, CW - 16, false), wh = wl.length * 8.5 * 1.32 + 12;
+    rectStroke(M, top, CW, wh, C.rot, 1.2);
+    para(M + 8, top + 6, w1, 8.5, CW - 16, { color: C.text });
+    top += wh + 14;
+
+    // Ergebnis
+    var a = pred.without.twoYear, b = pred.withTreatment.twoYear;
+    var head = 'Das geschätzte 2-Jahres-Risiko für TB beträgt ' + sig2(a.mid) + ' % (' + F.pct(a.lo) + '–' + F.pct(a.hi) + ' %) ohne präventive Behandlung und ' + sig2(b.mid) + ' % (' + F.pct(b.lo) + '–' + F.pct(b.hi) + ' %) mit präventiver Behandlung.';
+    top = para(M, top, head, 12, CW, { bold: true, after: 14 });
+
+    // Diagramm
+    var cx = M, ct = top, cw = 330, ch = 235, L = 34, R = 8, T = 6, B = 40;
+    var maxY = Math.max(0.05, pred.without.curve[50].hi) * 1.1;
+    var px = function (t) { return cx + L + (t / 5) * (cw - L - R); };
+    var py = function (v) { return ct + T + (1 - v / maxY) * (ch - T - B); };
+    text(cx, ct + 9, 'Kumulatives Risiko über 5 Jahre', 11, { bold: true });
+    ct += 16;
+    var step = maxY > 0.4 ? 0.1 : maxY > 0.15 ? 0.05 : maxY > 0.06 ? 0.02 : 0.01;
+    for (var v = 0; v <= maxY + 1e-9; v += step) {
+      seg(px(0), py(v), px(5), py(v), C.grau, 0.6);
+      var lab = String(Math.round(v * 100));
+      text(px(0) - 5 - tw(lab, 8), py(v) + 3, lab, 8);
+    }
+    for (var t = 0; t <= 5; t++) text(px(t) - 2.5, ct + ch - B + 12 + 0, String(t), 8);
+    function band(arm) {
+      var up = arm.curve.map(function (p) { return [px(p.t), py(p.hi)]; });
+      var down = arm.curve.slice().reverse().map(function (p) { return [px(p.t), py(p.lo)]; });
+      return up.concat(down);
+    }
+    function ln(arm) { return arm.curve.map(function (p) { return [px(p.t), py(p.mid)]; }); }
+    polygon(band(pred.without), C.rot, 'GS1');
+    polyline(ln(pred.without), C.rot, 1.8);
+    polygon(band(pred.withTreatment), C.blau, 'GS2');
+    polyline(ln(pred.withTreatment), C.dunkel, 1.8);
+    seg(px(2), py(maxY), px(2), py(0), C.dunkel, 0.6, '3 3');
+    seg(px(0), py(maxY), px(0), py(0), C.dunkel, 0.9);
+    seg(px(0), py(0), px(5), py(0), C.dunkel, 0.9);
+    var xl = 'Jahre seit dem Test auf TB-Infektion';
+    text(px(0) + ((px(5) - px(0)) - tw(xl, 8.5)) / 2, ct + ch - 4, xl, 8.5);
+    var yl = 'Kumulatives Risiko für eine TB-Erkrankung (%)';
+    text(cx + 8, (py(maxY) + py(0)) / 2 + tw(yl, 8.5) / 2, yl, 8.5, { rot: true });
+    var ly = ct + ch + 4;
+    text(cx + L, ly + 7, 'Präventive Behandlung:', 8.5);
+    rect(cx + L + 98, ly, 8, 8, C.rot); text(cx + L + 110, ly + 7, 'Nein', 8.5);
+    rect(cx + L + 140, ly, 8, 8, C.dunkel); text(cx + L + 152, ly + 7, 'Ja', 8.5);
+
+    // 100 Personen
+    var ix = M + 355, it = top, cell = 11.2, gap = 2.2, tb = Math.round(a.mid * 100);
+    text(ix, it + 9, 'Verläufe für 100 Personen', 11, { bold: true });
+    para(ix, it + 14, 'Vorhergesagte Verläufe nach 2 Jahren ohne präventive Behandlung.', 8, CW - 355, { color: C.text });
+    var gt = it + 50;
+    for (var r = 0; r < 10; r++) for (var c = 0; c < 10; c++) {
+      var index = (9 - c) * 10 + r;
+      rect(ix + c * (cell + gap), gt + r * (cell + gap), cell, cell, index < tb ? C.rot : C.gruen);
+    }
+    var gy = gt + 10 * (cell + gap) + 6;
+    rect(ix, gy, 8, 8, C.gruen); text(ix + 12, gy + 7, 'Gesund', 8.5);
+    rect(ix + 60, gy, 8, 8, C.rot); text(ix + 72, gy + 7, 'TB', 8.5);
+
+    top = Math.max(ct + ch + 20, gy + 16) + 6;
+    top = para(M, top, 'Number needed to treat, um 1 TB-Erkrankung zu verhindern: ' + nnt(pred), 10, CW, { bold: true, after: 10 });
+
+    // Angaben
+    text(M, top + 10, 'Verwendete Angaben', 11, { bold: true }); top += 18;
+    summaryRows(input, pred).forEach(function (rw) {
+      text(M, top + 9, rw[0], 9, { bold: true });
+      var lines = wrap(rw[1], 9, CW - 190, false);
+      lines.forEach(function (l, i) { text(M + 190, top + 9 + i * 12, l, 9, { color: C.text }); });
+      top += Math.max(1, lines.length) * 12 + 2;
+    });
+    top += 8;
+    text(M, top + 8, 'Erstellt am ' + new Date().toLocaleString('de-DE'), 8.5, { color: C.text }); top += 22;
+
+    // Fuß
+    var foot = 'ProgressTB ist ein Offline-Nachbau des Risikorechners von periskope.org/tb. © Original: periskope.org/tb. Literatur: Gupta RK, Calderwood CJ, Yavlinsky A, Krutikov M, Quartagno M, Aichelburg MC, Altet N, Diel R, Dobler CC, Dominguez J, Doyle JS, Erkens C, Geis S, Haldar P, Hauri AM, Hermansen T, Johnston JC, Lange C, Lange B, van Leth F, Muñoz L, Roder C, Romanowski K, Roth D, Sester M, Sloot R, Sotgiu G, Woltmann G, Yoshiyama T, Zellweger JP, Zenner D, Aldridge RW, Copas A, Rangaka MX, Lipman M, Noursadeghi M, Abubakar I. Discovery and validation of a personalized risk predictor for incident tuberculosis in low transmission settings. Nat Med. 2020;26(12):1941–1949. doi: 10.1038/s41591-020-1076-0.';
+    seg(M, top, PW - M, top, C.grau, 0.8);
+    para(M, top + 6, foot, 7.5, CW, { color: '0.3 0.3 0.3' });
+
+    // PDF zusammensetzen
+    var content = ops.join('\n');
+    var objs = [];
+    objs[1] = '<< /Type /Catalog /Pages 2 0 R >>';
+    objs[2] = '<< /Type /Pages /Kids [3 0 R] /Count 1 >>';
+    objs[3] = '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + PW.toFixed(2) + ' ' + PH.toFixed(2) + '] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> /ExtGState << /GS1 << /ca 0.2 >> /GS2 << /ca 0.25 >> >> >> /Contents 6 0 R >>';
+    objs[4] = '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>';
+    objs[5] = '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>';
+    objs[6] = '<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream';
+    objs[7] = '<< /Title (' + esc('ProgressTB - TB-Risikobericht') + ') /Producer (ProgressTB) >>';
+    var out = '%PDF-1.4\n', offs = [];
+    for (var i = 1; i < objs.length; i++) { offs[i] = out.length; out += i + ' 0 obj\n' + objs[i] + '\nendobj\n'; }
+    var xr = out.length;
+    out += 'xref\n0 ' + objs.length + '\n0000000000 65535 f \n';
+    for (var j = 1; j < objs.length; j++) out += ('0000000000' + offs[j]).slice(-10) + ' 00000 n \n';
+    out += 'trailer\n<< /Size ' + objs.length + ' /Root 1 0 R /Info 7 0 R >>\nstartxref\n' + xr + '\n%%EOF';
+    var bytes = new Uint8Array(out.length);
+    for (var k = 0; k < out.length; k++) bytes[k] = out.charCodeAt(k) & 255;
+    return bytes;
+  }
+
+  function downloadPdf(filename, bytes) {
+    var blob = new Blob([bytes], { type: 'application/pdf' });
+    if (window.navigator && window.navigator.msSaveOrOpenBlob) { window.navigator.msSaveOrOpenBlob(blob, filename); return; }
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  }
+
   downloadBtn.addEventListener('click', function () {
     if (!lastReport) return;
-    var p = lastReport.pred;
-    var body = '<h1>ProgressTB – TB-Risikobericht</h1><p class="warn">Zur Anwendung im Tuberkulose-Zentrum Hamburg. Die klinische Beurteilung bleibt immer erforderlich.</p><p class="warn"><strong>Gültigkeitsbereich:</strong> Das Modell gilt nur für Länder mit einer TB-Inzidenz von höchstens 20 pro 100.000 Einwohner und Jahr. <strong>Hinweis der Originalautoren:</strong> Der Rechner auf periskope.org ist nur für Forschungszwecke gedacht, da er nicht UKCA-zertifiziert ist (Stand der Originalseite: Version 2.1 vom 13.04.2026).</p>' +
-      '<p>' + headline(p) + '</p>' + chart(p) + '<p>Number needed to treat, um 1 TB-Erkrankung zu verhindern: ' + nnt(p) + '</p>' + summary(lastReport.input, p) +
-      '<p>Erstellt am ' + new Date().toLocaleString('de-DE') + '</p>' +
-      '<p style="font-size:13px">ProgressTB ist ein Offline-Nachbau des Risikorechners von periskope.org/tb. © Original: periskope.org/tb<br>Literatur: Gupta RK, Calderwood CJ, Yavlinsky A, Krutikov M, Quartagno M, Aichelburg MC, Altet N, Diel R, Dobler CC, Dominguez J, Doyle JS, Erkens C, Geis S, Haldar P, Hauri AM, Hermansen T, Johnston JC, Lange C, Lange B, van Leth F, Muñoz L, Roder C, Romanowski K, Roth D, Sester M, Sloot R, Sotgiu G, Woltmann G, Yoshiyama T, Zellweger JP, Zenner D, Aldridge RW, Copas A, Rangaka MX, Lipman M, Noursadeghi M, Abubakar I. Discovery and validation of a personalized risk predictor for incident tuberculosis in low transmission settings. Nat Med. 2020;26(12):1941–1949. doi: 10.1038/s41591-020-1076-0.</p>';
-    F.downloadHtml('progresstb-bericht.html', 'ProgressTB – TB-Risikobericht', body);
+    var d = new Date(), pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    downloadPdf('ProgressTB-Bericht-' + d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '.pdf', buildPdf(lastReport.input, lastReport.pred));
   });
 })();
 </script>
